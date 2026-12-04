@@ -1,0 +1,93 @@
+{
+ "id": "w138",
+ "repo": "shirakawa-gire",
+ "repository": "https://github.com/boku-kai/shirakawa-gire",
+ "title": "白河切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/139.jpg",
+     "thumb": "ndl/1017892/thumbs/139.jpg",
+     "frame": 139,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000139",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      616,
+      592,
+      1152,
+      1376
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/051.jpg",
+     "thumb": "ndl/1179359/thumbs/051.jpg",
+     "frame": 51,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000051",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      935,
+      1329,
+      2285,
+      2668
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/124.jpg",
+     "thumb": "ndl/1907743/thumbs/124.jpg",
+     "frame": 124,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000124",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      446,
+      836,
+      1692,
+      1900
+     ]
+    }
+   ]
+  }
+ ]
+}
